@@ -1,0 +1,172 @@
+{
+  "resolution_and_size_ablation_8x8_z16": {
+    "8x8_1257_train_30ep": {
+      "test_mse": 0.01601549869079502,
+      "test_psnr": 18.505424315069295,
+      "sharpness_ratio": 0.7738835215568542
+    },
+    "8x8_55k_train_30ep": {
+      "test_mse": 0.002012332801806982,
+      "test_psnr": 28.139605823919073,
+      "sharpness_ratio": 0.9602912068367004
+    }
+  },
+  "sharpness_and_ssim_28x28": [
+    {
+      "model_family": "PCA",
+      "latent_dim": 16,
+      "test_mse": 0.02538123687942869,
+      "test_ssim": 0.6376677945788585,
+      "sharpness_ratio": 0.7720038890838623
+    },
+    {
+      "model_family": "FC-AE",
+      "latent_dim": 16,
+      "test_mse": 0.00907942529538565,
+      "test_ssim": 0.9188840976290267,
+      "sharpness_ratio": 0.9124162197113037
+    },
+    {
+      "model_family": "Conv-AE",
+      "latent_dim": 16,
+      "test_mse": 0.008946684442538195,
+      "test_ssim": 0.9263021980085349,
+      "sharpness_ratio": 0.8993309736251831
+    },
+    {
+      "model_family": "VAE",
+      "latent_dim": 16,
+      "test_mse": 0.01572533691305967,
+      "test_ssim": 0.8471487508543578,
+      "sharpness_ratio": 0.8388517498970032
+    },
+    {
+      "model_family": "PCA",
+      "latent_dim": 32,
+      "test_mse": 0.015209613842048234,
+      "test_ssim": 0.7073509932938764,
+      "sharpness_ratio": 0.8810619115829468
+    },
+    {
+      "model_family": "FC-AE",
+      "latent_dim": 32,
+      "test_mse": 0.005271214681858433,
+      "test_ssim": 0.9514037277185767,
+      "sharpness_ratio": 0.934070885181427
+    },
+    {
+      "model_family": "Conv-AE",
+      "latent_dim": 32,
+      "test_mse": 0.004596944953980374,
+      "test_ssim": 0.962521764685951,
+      "sharpness_ratio": 0.9295482635498047
+    },
+    {
+      "model_family": "VAE",
+      "latent_dim": 32,
+      "test_mse": 0.015606464494912434,
+      "test_ssim": 0.8439050979956039,
+      "sharpness_ratio": 0.8406121134757996
+    },
+    {
+      "model_family": "PCA",
+      "latent_dim": 64,
+      "test_mse": 0.007752728352708658,
+      "test_ssim": 0.7660354801633105,
+      "sharpness_ratio": 0.9832333922386169
+    },
+    {
+      "model_family": "FC-AE",
+      "latent_dim": 64,
+      "test_mse": 0.004540707457157708,
+      "test_ssim": 0.95746356999356,
+      "sharpness_ratio": 0.938487708568573
+    },
+    {
+      "model_family": "Conv-AE",
+      "latent_dim": 64,
+      "test_mse": 0.0027787496166692014,
+      "test_ssim": 0.9774270662955882,
+      "sharpness_ratio": 0.9442357420921326
+    },
+    {
+      "model_family": "VAE",
+      "latent_dim": 64,
+      "test_mse": 0.014726073266037582,
+      "test_ssim": 0.853076545603936,
+      "sharpness_ratio": 0.8463883996009827
+    },
+    {
+      "model_family": "PCA",
+      "latent_dim": 128,
+      "test_mse": 0.0034030634008696803,
+      "test_ssim": 0.831420586553445,
+      "sharpness_ratio": 1.0477837324142456
+    },
+    {
+      "model_family": "FC-AE",
+      "latent_dim": 128,
+      "test_mse": 0.00418886782562482,
+      "test_ssim": 0.9609054009214164,
+      "sharpness_ratio": 0.9411827921867371
+    },
+    {
+      "model_family": "Conv-AE",
+      "latent_dim": 128,
+      "test_mse": 0.0024542693403683032,
+      "test_ssim": 0.9798970111041326,
+      "sharpness_ratio": 0.9502869248390198
+    },
+    {
+      "model_family": "VAE",
+      "latent_dim": 128,
+      "test_mse": 0.01612307925678363,
+      "test_ssim": 0.8412130702167131,
+      "sharpness_ratio": 0.839234471321106
+    }
+  ],
+  "training_horizon_fc_ae": [
+    {
+      "latent_dim": 16,
+      "val_mse_epoch_30": 0.010629719732701779,
+      "best_val_mse": 0.009263455908000469,
+      "best_epoch": 60,
+      "epochs_ran": 60
+    },
+    {
+      "latent_dim": 32,
+      "val_mse_epoch_30": 0.007218890137225389,
+      "best_val_mse": 0.005399948347359896,
+      "best_epoch": 60,
+      "epochs_ran": 60
+    },
+    {
+      "latent_dim": 64,
+      "val_mse_epoch_30": 0.006600380156189203,
+      "best_val_mse": 0.004631930438429117,
+      "best_epoch": 60,
+      "epochs_ran": 60
+    },
+    {
+      "latent_dim": 128,
+      "val_mse_epoch_30": 0.0062508392587304114,
+      "best_val_mse": 0.004291070055216551,
+      "best_epoch": 60,
+      "epochs_ran": 60
+    }
+  ],
+  "preprocessing_mismatch_ablation": {
+    "blind_resize": {
+      "mse": 0.5800037887166346,
+      "orig_pred": 7,
+      "recon_pred": 0,
+      "recon_conf": 0.9471321105957031
+    },
+    "proper_preprocessing": {
+      "mse": 0.0036265889444240997,
+      "orig_pred": 7,
+      "recon_pred": 7,
+      "recon_conf": 0.9999611377716064
+    }
+  }
+}
