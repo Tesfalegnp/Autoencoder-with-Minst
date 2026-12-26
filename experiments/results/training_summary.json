@@ -1,0 +1,255 @@
+{
+  "pca": [
+    {
+      "run_name": "pca_z16",
+      "latent_dim": 16,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.5942988991737366,
+      "val_mse_clipped": 0.025827063247561455,
+      "val_mse_raw": 0.027281660586595535,
+      "fit_time_sec": 17.139618942999732,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z16.npz"
+    },
+    {
+      "run_name": "pca_z32",
+      "latent_dim": 32,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.7436617016792297,
+      "val_mse_clipped": 0.015606943517923355,
+      "val_mse_raw": 0.017222769558429718,
+      "fit_time_sec": 15.497968690000562,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z32.npz"
+    },
+    {
+      "run_name": "pca_z64",
+      "latent_dim": 64,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.8619778156280518,
+      "val_mse_clipped": 0.007968186400830746,
+      "val_mse_raw": 0.009277033619582653,
+      "fit_time_sec": 23.30335599299906,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z64.npz"
+    },
+    {
+      "run_name": "pca_z128",
+      "latent_dim": 128,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.9364785552024841,
+      "val_mse_clipped": 0.003460726235061884,
+      "val_mse_raw": 0.004269876051694155,
+      "fit_time_sec": 20.768535887000326,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z128.npz"
+    }
+  ],
+  "fc_ae": [
+    {
+      "run_name": "fc_ae_z16",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z16_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z16_last.pt",
+      "best_epoch": 60,
+      "epochs_ran": 60,
+      "best_val_loss": 0.009263455908000469,
+      "best_val_recon_mse": 0.009263455908000469,
+      "best_val_kl": null,
+      "parameter_count": 472608,
+      "training_time_sec": 757.1339759499988
+    },
+    {
+      "run_name": "fc_ae_z32",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z32_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z32_last.pt",
+      "best_epoch": 60,
+      "epochs_ran": 60,
+      "best_val_loss": 0.005399948347359896,
+      "best_val_recon_mse": 0.005399948347359896,
+      "best_val_kl": null,
+      "parameter_count": 476720,
+      "training_time_sec": 771.3399868790002
+    },
+    {
+      "run_name": "fc_ae_z64",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z64_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z64_last.pt",
+      "best_epoch": 60,
+      "epochs_ran": 60,
+      "best_val_loss": 0.004631930438429117,
+      "best_val_recon_mse": 0.004631930438429117,
+      "best_val_kl": null,
+      "parameter_count": 484944,
+      "training_time_sec": 779.9419498610005
+    },
+    {
+      "run_name": "fc_ae_z128",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z128_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/fc_ae_z128_last.pt",
+      "best_epoch": 60,
+      "epochs_ran": 60,
+      "best_val_loss": 0.004291070055216551,
+      "best_val_recon_mse": 0.004291070055216551,
+      "best_val_kl": null,
+      "parameter_count": 501392,
+      "training_time_sec": 822.2499235060004
+    }
+  ],
+  "vae_beta_ablation": [
+    {
+      "run_name": "vae_z32_beta0.0002",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.0002_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.0002_last.pt",
+      "best_epoch": 41,
+      "epochs_ran": 45,
+      "best_val_loss": 0.015058510068058967,
+      "best_val_recon_mse": 0.008650165959447622,
+      "best_val_kl": 32.041722259521485,
+      "parameter_count": 480848,
+      "training_time_sec": 601.9866691530005,
+      "beta": 0.0002
+    },
+    {
+      "run_name": "vae_z32_beta0.001",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.001_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.001_last.pt",
+      "best_epoch": 33,
+      "epochs_ran": 36,
+      "best_val_loss": 0.02833467483520508,
+      "best_val_recon_mse": 0.015787383122742176,
+      "best_val_kl": 12.547290979003906,
+      "parameter_count": 480848,
+      "training_time_sec": 511.59689853800046,
+      "beta": 0.001
+    },
+    {
+      "run_name": "vae_z32_beta0.005",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.005_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.005_last.pt",
+      "best_epoch": 40,
+      "epochs_ran": 45,
+      "best_val_loss": 0.05338362846970558,
+      "best_val_recon_mse": 0.04073462589979172,
+      "best_val_kl": 2.529800612258911,
+      "parameter_count": 480848,
+      "training_time_sec": 628.0923760999995,
+      "beta": 0.005
+    },
+    {
+      "run_name": "vae_z32_beta0.02",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.02_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.02_last.pt",
+      "best_epoch": 28,
+      "epochs_ran": 28,
+      "best_val_loss": 0.06697757811546326,
+      "best_val_recon_mse": 0.06697674337625503,
+      "best_val_kl": 4.1760259895818306e-05,
+      "parameter_count": 480848,
+      "training_time_sec": 392.94954860600046,
+      "beta": 0.02
+    }
+  ],
+  "vae": [
+    {
+      "run_name": "vae_z16_beta0.001",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z16_beta0.001_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z16_beta0.001_last.pt",
+      "best_epoch": 44,
+      "epochs_ran": 45,
+      "best_val_loss": 0.02821730154454708,
+      "best_val_recon_mse": 0.015893627893924712,
+      "best_val_kl": 12.323673004150391,
+      "parameter_count": 474672,
+      "training_time_sec": 615.3483329129995
+    },
+    {
+      "run_name": "vae_z32_beta0.001",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.001_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.001_last.pt",
+      "best_epoch": 33,
+      "epochs_ran": 36,
+      "best_val_loss": 0.02833467483520508,
+      "best_val_recon_mse": 0.015787383122742176,
+      "best_val_kl": 12.547290979003906,
+      "parameter_count": 480848,
+      "training_time_sec": 511.59689853800046,
+      "beta": 0.001
+    },
+    {
+      "run_name": "vae_z64_beta0.001",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z64_beta0.001_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z64_beta0.001_last.pt",
+      "best_epoch": 44,
+      "epochs_ran": 45,
+      "best_val_loss": 0.027931763491034507,
+      "best_val_recon_mse": 0.014967704103887081,
+      "best_val_kl": 12.964058583068848,
+      "parameter_count": 493200,
+      "training_time_sec": 617.3545996930006
+    },
+    {
+      "run_name": "vae_z128_beta0.001",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z128_beta0.001_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z128_beta0.001_last.pt",
+      "best_epoch": 43,
+      "epochs_ran": 45,
+      "best_val_loss": 0.028606684750318526,
+      "best_val_recon_mse": 0.016308097168803215,
+      "best_val_kl": 12.298587161254883,
+      "parameter_count": 517904,
+      "training_time_sec": 717.6478125759986
+    }
+  ],
+  "classifier": {
+    "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/mnist_eval_classifier.pt",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.9898,
+    "training_time_sec": 665.8156735740013
+  },
+  "conv_ae": [
+    {
+      "run_name": "conv_ae_z16",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z16_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z16_last.pt",
+      "best_epoch": 25,
+      "epochs_ran": 25,
+      "best_val_loss": 0.00914141887575388,
+      "best_val_recon_mse": 0.00914141887575388,
+      "best_val_kl": null,
+      "parameter_count": 63505,
+      "training_time_sec": 1115.95232262
+    },
+    {
+      "run_name": "conv_ae_z32",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z32_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z32_last.pt",
+      "best_epoch": 25,
+      "epochs_ran": 25,
+      "best_val_loss": 0.0046995197921991345,
+      "best_val_recon_mse": 0.0046995197921991345,
+      "best_val_kl": null,
+      "parameter_count": 113697,
+      "training_time_sec": 1060.6042769150008
+    },
+    {
+      "run_name": "conv_ae_z64",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z64_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z64_last.pt",
+      "best_epoch": 25,
+      "epochs_ran": 25,
+      "best_val_loss": 0.002857297630980611,
+      "best_val_recon_mse": 0.002857297630980611,
+      "best_val_kl": null,
+      "parameter_count": 214081,
+      "training_time_sec": 1153.2060731249985
+    },
+    {
+      "run_name": "conv_ae_z128",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z128_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/conv_ae_z128_last.pt",
+      "best_epoch": 25,
+      "epochs_ran": 25,
+      "best_val_loss": 0.0025122375760227443,
+      "best_val_recon_mse": 0.0025122375760227443,
+      "best_val_kl": null,
+      "parameter_count": 414849,
+      "training_time_sec": 1211.587298475999
+    }
+  ]
+}
