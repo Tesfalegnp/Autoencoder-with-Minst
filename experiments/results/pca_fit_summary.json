@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "run_name": "pca_z16",
+      "latent_dim": 16,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.5942988991737366,
+      "val_mse_clipped": 0.025827063247561455,
+      "val_mse_raw": 0.027281660586595535,
+      "fit_time_sec": 17.139618942999732,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z16.npz"
+    },
+    {
+      "run_name": "pca_z32",
+      "latent_dim": 32,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.7436617016792297,
+      "val_mse_clipped": 0.015606943517923355,
+      "val_mse_raw": 0.017222769558429718,
+      "fit_time_sec": 15.497968690000562,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z32.npz"
+    },
+    {
+      "run_name": "pca_z64",
+      "latent_dim": 64,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.8619778156280518,
+      "val_mse_clipped": 0.007968186400830746,
+      "val_mse_raw": 0.009277033619582653,
+      "fit_time_sec": 23.30335599299906,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z64.npz"
+    },
+    {
+      "run_name": "pca_z128",
+      "latent_dim": 128,
+      "svd_solver": "full",
+      "explained_variance_ratio": 0.9364785552024841,
+      "val_mse_clipped": 0.003460726235061884,
+      "val_mse_raw": 0.004269876051694155,
+      "fit_time_sec": 20.768535887000326,
+      "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/pca_z128.npz"
+    }
+  ]
+}
