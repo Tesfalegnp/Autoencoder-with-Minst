@@ -1,0 +1,30 @@
+{
+  "model_type": "conv_ae",
+  "latent_dim": 128,
+  "beta": 0.001,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_epochs": 25,
+  "early_stopping_patience": 6,
+  "early_stopping_min_delta": 1e-05,
+  "seed": 42,
+  "device": "auto",
+  "hidden_dims": [
+    256,
+    128
+  ],
+  "conv_channels": [
+    8,
+    16,
+    32
+  ],
+  "run_name": "conv_ae_z128",
+  "resolved_device": "cpu",
+  "parameter_count": 414849,
+  "epochs_ran": 25,
+  "best_epoch": 25,
+  "best_val_loss": 0.0025122375760227443,
+  "best_val_recon_mse": 0.0025122375760227443,
+  "best_val_kl": null,
+  "training_time_sec": 1211.587298475999
+}
