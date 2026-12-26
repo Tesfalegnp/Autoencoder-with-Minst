@@ -1,0 +1,30 @@
+{
+  "model_type": "fc_ae",
+  "latent_dim": 64,
+  "beta": 0.001,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_epochs": 60,
+  "early_stopping_patience": 7,
+  "early_stopping_min_delta": 1e-05,
+  "seed": 42,
+  "device": "auto",
+  "hidden_dims": [
+    256,
+    128
+  ],
+  "conv_channels": [
+    8,
+    16,
+    32
+  ],
+  "run_name": "fc_ae_z64",
+  "resolved_device": "cpu",
+  "parameter_count": 484944,
+  "epochs_ran": 60,
+  "best_epoch": 60,
+  "best_val_loss": 0.004631930438429117,
+  "best_val_recon_mse": 0.004631930438429117,
+  "best_val_kl": null,
+  "training_time_sec": 779.9419498610005
+}
