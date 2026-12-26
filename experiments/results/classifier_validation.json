@@ -1,0 +1,6 @@
+{
+  "checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/mnist_eval_classifier.pt",
+  "best_epoch": 8,
+  "best_val_accuracy": 0.9898,
+  "training_time_sec": 665.8156735740013
+}
