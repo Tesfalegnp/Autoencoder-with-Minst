@@ -1,0 +1,30 @@
+{
+  "model_type": "vae",
+  "latent_dim": 32,
+  "beta": 0.02,
+  "batch_size": 256,
+  "learning_rate": 0.001,
+  "max_epochs": 45,
+  "early_stopping_patience": 6,
+  "early_stopping_min_delta": 1e-05,
+  "seed": 42,
+  "device": "auto",
+  "hidden_dims": [
+    256,
+    128
+  ],
+  "conv_channels": [
+    8,
+    16,
+    32
+  ],
+  "run_name": "vae_z32_beta0.02",
+  "resolved_device": "cpu",
+  "parameter_count": 480848,
+  "epochs_ran": 28,
+  "best_epoch": 28,
+  "best_val_loss": 0.06697757811546326,
+  "best_val_recon_mse": 0.06697674337625503,
+  "best_val_kl": 4.1760259895818306e-05,
+  "training_time_sec": 392.94954860600046
+}
