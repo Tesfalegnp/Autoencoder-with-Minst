@@ -1,0 +1,57 @@
+{
+  "latent_dim": 32,
+  "ablation": [
+    {
+      "run_name": "vae_z32_beta0.0002",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.0002_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.0002_last.pt",
+      "best_epoch": 41,
+      "epochs_ran": 45,
+      "best_val_loss": 0.015058510068058967,
+      "best_val_recon_mse": 0.008650165959447622,
+      "best_val_kl": 32.041722259521485,
+      "parameter_count": 480848,
+      "training_time_sec": 601.9866691530005,
+      "beta": 0.0002
+    },
+    {
+      "run_name": "vae_z32_beta0.001",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.001_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.001_last.pt",
+      "best_epoch": 33,
+      "epochs_ran": 36,
+      "best_val_loss": 0.02833467483520508,
+      "best_val_recon_mse": 0.015787383122742176,
+      "best_val_kl": 12.547290979003906,
+      "parameter_count": 480848,
+      "training_time_sec": 511.59689853800046,
+      "beta": 0.001
+    },
+    {
+      "run_name": "vae_z32_beta0.005",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.005_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.005_last.pt",
+      "best_epoch": 40,
+      "epochs_ran": 45,
+      "best_val_loss": 0.05338362846970558,
+      "best_val_recon_mse": 0.04073462589979172,
+      "best_val_kl": 2.529800612258911,
+      "parameter_count": 480848,
+      "training_time_sec": 628.0923760999995,
+      "beta": 0.005
+    },
+    {
+      "run_name": "vae_z32_beta0.02",
+      "best_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.02_best.pt",
+      "last_checkpoint_path": "/home/hope/Projects/autoencoder-MNIST/checkpoints/vae_z32_beta0.02_last.pt",
+      "best_epoch": 28,
+      "epochs_ran": 28,
+      "best_val_loss": 0.06697757811546326,
+      "best_val_recon_mse": 0.06697674337625503,
+      "best_val_kl": 4.1760259895818306e-05,
+      "parameter_count": 480848,
+      "training_time_sec": 392.94954860600046,
+      "beta": 0.02
+    }
+  ]
+}
